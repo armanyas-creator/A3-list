@@ -1,0 +1,23 @@
+def analyze_list(numbers):
+
+    total = sum(numbers)
+
+    average = total / len(numbers)
+
+    largest = max(numbers)
+
+    smallest = min(numbers)
+
+    return total, average, largest, smallest
+num_list = [10, 20, 5, 8, 30]
+
+total, avg, largest, smallest = analyze_list(num_list)
+
+print("Sum:", total)
+
+print("Average:", avg)
+
+print("Largest:", largest)
+
+print("Smallest:", smallest)
+
